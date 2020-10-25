@@ -1,4 +1,4 @@
-## GDRegressor
+## LearningModels.GDRegressor
 
 Linear regression model that proceeds to sequential learning via gradient descent.  
 The model can be found in _Bishop, Pattern Recognition and Machine Learning, p.138-147_.
