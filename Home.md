@@ -43,7 +43,7 @@ Here we summarize the user friendly modules provided by FLSimulator.
 - **BasisFunctions**  
 Module that provides functions to transform original input (vector) observations.
 
-- **LearningModels** 
+- **LearningModels**  
 Module that gives access to 2 linear supervised learning models for a simulation:
 
   - Linear Regression (trained via SGD)
