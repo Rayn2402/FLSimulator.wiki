@@ -22,6 +22,8 @@ The entity regrouping a set of **nodes** and a single **central server** is name
 
 In order to train a global model across a network, the federated learning approach leans on an iterative algorithm where each iteration is known as a training round. In the figure below, we present we present the main procedure executed throughout the _t_-th training round.
 
+<img src="https://github.com/Rayn2402/FLSimulator/blob/Figures/Figures/training_round.png" width="580">
+
 1. The  central  server  select  a  subset of _k_ nodes among the _n_ nodes available. When _k_=_n_,  we will refer to this situation as full node participation in opposition to a partial participation situation when _k_<_n_, which is more common in a high scale network where we want to reduce communication cost between central server and nodes.  
 
 2. The central server broadcasts its current model to each node of the subset.  
