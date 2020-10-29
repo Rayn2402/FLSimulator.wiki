@@ -30,7 +30,7 @@ GDRegressor(phi, eta0=1, learning_rate='adaptive')
 ```
 train(self, X, t, nb_epoch, minibatch_size=1, weight_init=None)
 ```
-Trains the linear regressor according to observations in the dataset X and their respective targets in t.  
+Trains the linear regressor according to the observations in the dataset X and their respective targets in t.  
 The weights are updated using least-mean-squares (LMS) algorithm.
 
 ![lms]
