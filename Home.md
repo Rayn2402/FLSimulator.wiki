@@ -20,7 +20,7 @@ The entity regrouping a set of **nodes** and a single **central server** is name
 
 ### Training process
 
-In order to train a global model across a network, the federated learning approach leans on an iterative algorithm where each iteration is known as a training round. In the figure below, we present we present the main procedure executed throughout the _t_-th training round.
+In order to train a global model across a network, the federated learning approach leans on an iterative algorithm where each iteration is known as a training round. In the figure below, we present the main procedure executed throughout the _t_-th training round.
 
 <img src="https://github.com/Rayn2402/FLSimulator/blob/master/Figures/training_round.png" width="580">
 
@@ -44,7 +44,7 @@ Here we summarize the user friendly modules provided by FLSimulator.
 Module that provides functions to transform original input (vector) observations.
 
 - **LearningModels**  
-Module that gives access to 2 linear supervised learning models for a simulation:
+Module that gives access to 2 linear supervised learning models:
 
   - Linear Regression (trained via SGD)
   - Logistic Regression
