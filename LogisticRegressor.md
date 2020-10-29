@@ -32,7 +32,7 @@ LogisticRegressor(phi, eta0=1, learning_rate='adaptive')
 ```
 train(self, X, t, nb_epoch, minibatch_size=1, weight_init=None)
 ```
-Trains the logistic regressor according to observations in the dataset X and their respective targets in t.  
+Trains the logistic regressor according to the observations in the dataset X and their respective targets in t.  
 The weights are updated sequentially using the gradient of the cross-entropy loss.
 
 ![CrossEntropy]
@@ -87,7 +87,7 @@ Predicts the probability of an input x to have label 1.
 plot_model(X, t, title=None, save=False, save_path='', filename='model', save_format='.pdf')
 ```
 Plots the the prediction curve of our model (only available with 1-D or 2-D feature space).  
-The x-axis labels will be associated to w^t * phi(x).  
+The x-axis labels will be associated to ![w_t_phi].  
 
 - **X**: N x 1 numpy array with training observations.
 - **t**: N x 1 numpy array with training labels
@@ -97,5 +97,6 @@ The x-axis labels will be associated to w^t * phi(x).
 - **filename**: name of the file if it is saved
 - **save_format**: saving format
 
-[LogisticReg]: http://chart.apis.google.com/chart?cht=tx&chl=y(\mathbf{x},\mathbf{w})=\sigma(\mathbf{w}^t\phi(x))
-[CrossEntropy]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{w}^{(k%2B1)}=\mathbf{w}^{(k)}-\eta(y(\mathbf{x}_n,\mathbf{w})-t_n)\phi(\mathbf{x}_n)
+[LogisticReg]: http://chart.apis.google.com/chart?cht=tx&chl=f_{\mathbf{w}}(\mathbf{x})=\sigma(\mathbf{w}^t\phi(x))
+[CrossEntropy]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{w}^{(k%2B1)}=\mathbf{w}^{(k)}-\eta(f_{\mathbf{w}}(\mathbf{x})-t_n)\phi(\mathbf{x}_n)
+[w_t_phi]:http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{w}^t\phi(x)
