@@ -47,7 +47,7 @@ The weights are updated using least-mean-squares (LMS) algorithm.
 reset_weights()
 ```
 
-Reset the weights of the model randomly by sampling each of them from a standard normal distribution.
+Resets the weights of the model randomly by sampling each of them from a standard normal distribution.
 
 #### <ins>loss</ins>
  
@@ -94,5 +94,5 @@ Plots the prediction curve of our model (only available with 1-D feature space).
 - **filename**: name of the file if it is saved
 - **save_format**: saving format
 
-[GDReg]: http://chart.apis.google.com/chart?cht=tx&chl=y(\mathbf{x},\mathbf{w})=\mathbf{w}^{t}\phi(\mathbf{x})
-[lms]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{w}^{(k%2B1)}=\mathbf{w}^{(k)}-\eta(t_n-y(\mathbf{x}_n,\mathbf{w}))\phi(\mathbf{x}_n)
+[GDReg]: http://chart.apis.google.com/chart?cht=tx&chl=f_{\mathbf{w}}(\mathbf{x})=\mathbf{w}^{t}\phi(\mathbf{x})
+[lms]: http://chart.apis.google.com/chart?cht=tx&chl=\mathbf{w}^{(k%2B1)}=\mathbf{w}^{(k)}-\eta(t_n-f_{\mathbf{w}}(\mathbf{x}_n))\phi(\mathbf{x}_n)
